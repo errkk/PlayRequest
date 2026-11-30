@@ -35,9 +35,9 @@ defmodule PR.MixProject do
       {:postgrex, ">= 0.0.0"},
       {:phoenix_pubsub, "~> 2.0"},
       {:jason, "~> 1.0"},
-      {:oauth2, "~> 2.0"},
+      {:oauth2, "~> 2.1"},
       {:certifi, "~> 2.2"},
-      {:telemetry_poller, "~> 0.4"},
+      {:telemetry_poller, "~> 1.0"},
       {:telemetry_metrics, "~> 0.4"},
       {:phoenix, "~> 1.8.0"},
       {:phoenix_live_view, "~> 1.0"},
@@ -58,7 +58,8 @@ defmodule PR.MixProject do
       {:meck, "~> 1.2", only: :test, override: true},
       {:heroicons, "~> 0.5"},
       {:libcluster, "~> 3.3"},
-      {:sentry, "~> 10.1"},
+      {:sentry, "~> 14.1"},
+      {:hackney, "~> 4.12"},
       {:quantum, "~> 3.0"},
       {:highlander, "~> 0.2"}
     ]

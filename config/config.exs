@@ -44,6 +44,8 @@ config :logger_json, :backend,
   json_encoder: Jason,
   formatter: LoggerJSON.Formatters.BasicLogger
 
+config :oauth2, adapter: Tesla.Adapter.Hackney
+
 # Use Jason for JSON parsing in Phoenix
 config :phoenix, :json_library, Jason
 
