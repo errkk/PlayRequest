@@ -1,6 +1,5 @@
 defmodule PRWeb.PlaybackLive do
   require Logger
-  use Phoenix.HTML
   use PRWeb, :live_view
   use PRWeb, :helpers
 

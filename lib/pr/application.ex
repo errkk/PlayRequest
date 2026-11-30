@@ -35,6 +35,8 @@ defmodule PR.Application do
         :debug
       )
 
+    LoggerJSON.Plug.attach("logger-json-requests", [:phoenix, :endpoint, :stop], :info)
+
     Supervisor.start_link(children, strategy: :one_for_one, name: PR.Supervisor)
   end
 
