@@ -32,8 +32,6 @@ defmodule PRWeb.Endpoint do
     only: PRWeb.static_paths()
   )
 
-  plug(LoggerJSON.Plug)
-
   # Code reloading can be explicitly enabled under the
   # :code_reloader configuration of your endpoint.
   if code_reloading? do
@@ -43,7 +41,7 @@ defmodule PRWeb.Endpoint do
   end
 
   plug(Plug.RequestId)
-  # Log level debug, cos Plug.LoggerJSON logs requests for non-dev
+  # Log level debug, cos LoggerJSON.Plug logs requests (attached in PR.Application)
   plug(Plug.Telemetry, event_prefix: [:phoenix, :endpoint], log: :debug)
 
   plug(Plug.Parsers,

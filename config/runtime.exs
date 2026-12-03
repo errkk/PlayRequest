@@ -71,9 +71,9 @@ config :sentry,
 
 # Production-specific configuration
 if config_env() == :prod do
-  config :logger,
-    backends: [LoggerJSON],
-    level: :info
+  config :logger, level: :info
+
+  config :logger, :default_handler, formatter: LoggerJSON.Formatters.Basic.new(metadata: :all)
 
   config :pr, PR.Repo,
     url: System.get_env("DATABASE_URL") || raise("DATABASE_URL not available"),

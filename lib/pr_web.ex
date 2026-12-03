@@ -26,7 +26,7 @@ defmodule PRWeb do
         layouts: [html: PRWeb.Layouts]
 
       import Plug.Conn
-      import PRWeb.Gettext
+      use Gettext, backend: PRWeb.Gettext
 
       unquote(verified_routes())
     end
@@ -96,7 +96,7 @@ defmodule PRWeb do
       import Phoenix.HTML
       # Core UI components and translation
       import PRWeb.CoreComponents
-      import PRWeb.Gettext
+      use Gettext, backend: PRWeb.Gettext
 
       # Shortcut for generating JS commands
       alias Phoenix.LiveView.JS

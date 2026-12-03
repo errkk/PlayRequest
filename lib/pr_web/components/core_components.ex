@@ -12,7 +12,7 @@ defmodule PRWeb.CoreComponents do
   use Phoenix.Component
 
   alias Phoenix.LiveView.JS
-  import PRWeb.Gettext
+  use Gettext, backend: PRWeb.Gettext
 
   @doc """
   Renders a modal.
