@@ -66,7 +66,8 @@ config :pr, :feature_flags,
 config :sentry,
   dsn: System.get_env("SENTRY_DSN"),
   enable_source_code_context: true,
-  root_source_code_path: File.cwd!()
+  root_source_code_paths: [File.cwd!()],
+  client: Sentry.HackneyClient
 
 # Production-specific configuration
 if config_env() == :prod do
